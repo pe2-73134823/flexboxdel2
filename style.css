@@ -1,0 +1,12 @@
+header, footer {
+    display: flex; 
+    justify-content: center;
+    background-color: #dddddd;
+}
+.main {
+    display: flex;
+    flex-direction: row;
+}
+nav {
+    background-color: #f4f4f4;
+}
