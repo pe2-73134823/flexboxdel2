@@ -15,7 +15,7 @@ header, footer {
     flex-direction: row;
 }
 nav, section {
-    padding: 10px;
+    padding: 5px;
 }
 nav {
     background-color: #f4f4f4;
@@ -25,4 +25,29 @@ nav {
 section {
     background-color: #ffffff;
     width: 80%;
+}
+nav ul {
+    padding: 0;
+    margin: -5px;
+    list-style-type: none;
+}
+nav li {
+    width: 100%;
+    display: block;
+}
+nav a {
+    text-decoration: none;
+    color: black;
+    display: block;
+    height: 100%;
+    width: 100%;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    padding-left: 3px;
+}
+#selectednav {
+    background-color: #cbcbcb;
+}
+nav li:hover {
+    background-color: #dddddd !important;
 }
