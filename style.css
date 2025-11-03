@@ -53,6 +53,7 @@ nav li:hover {
 }
 section a {
     text-decoration: none;
+    white-space: nowrap;
 }
 section p {
     margin-top: 5px;
