@@ -51,3 +51,16 @@ nav a {
 nav li:hover {
     background-color: #dddddd !important;
 }
+section a {
+    text-decoration: none;
+}
+section p {
+    margin-top: 5px;
+}
+section ul {
+    margin-top: -10px;
+}
+code {
+    font-size: 1.1em;
+    background-color: #f4f4f4;
+}
